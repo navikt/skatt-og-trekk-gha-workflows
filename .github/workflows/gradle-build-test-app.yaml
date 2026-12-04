@@ -52,6 +52,7 @@ jobs:
       - name: Build and test application
         working-directory: ${{ inputs.project-directory }}
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GRADLE_TASK: ${{ inputs.gradle-task }}
         run: $GRADLE_TASK
 
